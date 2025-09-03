@@ -1,18 +1,15 @@
 # uvtorch
 
-`uvtorch` is a collection of scripts designed to simplify the installation of PyTorch, torchvision, and torchaudio, with a focus on detecting the appropriate CUDA version and utilizing a local wheel cache for faster, more efficient installations.
+`uvtorch` is a setup script designed to simplify the installation of PyTorch, torchvision, and torchaudio, with a focus on detecting the appropriate python version, CUDA version and utilizing a local wheel cache for faster, more efficient installations and setup of virtual environment.
 
-## 📄 License
+<img width="1203" height="433" alt="image" src="https://github.com/user-attachments/assets/d4063732-8b04-4456-b133-0662f6cc2276" />
 
-This project is licensed under the Apache-2.0 License - see the [LICENSE](LICENSE) file for details.
 
 ## 📂 Core Files
 
 *   `torchinstall.py`: The main Python script responsible for detecting the CUDA version, managing the pip wheel cache, and installing PyTorch and its related libraries.
 *   `torch.bat`: A Windows batch file that executes `torchinstall.py` using `pip` for installation.
 *   `uvtorch.bat`: A Windows batch file that also executes `torchinstall.py`. **Note**: While this script sets `TORCH_INSTALLER=uv`, the current `torchinstall.py` only utilizes `pip` for installations. Future updates may integrate `uv` as an alternative installer.
-*   `LICENSE`: The license file for the project.
-*   `.gitignore`: Specifies intentionally untracked files to ignore by Git.
 
 ## ✨ Features
 
